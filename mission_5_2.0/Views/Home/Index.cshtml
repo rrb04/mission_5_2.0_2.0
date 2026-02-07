@@ -1,0 +1,38 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to the Hiking Hub</h1>
+    <p>Explore the great outdoors, one step at a time.</p>
+</div>
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="~/img/hobby1.jpg" alt="Hiking up a mountain" class="img-fluid rounded" />
+        </div>
+        <div class="col-md-6">
+            <h3>Why I Love Hiking</h3>
+            <p>
+                Hiking is more than just walking; it is a way to disconnect from the busy digital world
+                and reconnect with nature. I started hiking about five years ago and have never looked back.
+                There is something incredibly peaceful about reaching a summit and seeing the world from above.
+            </p>
+            <p>
+                My favorite places to hike are in the national parks. Whether it is a desert landscape or a
+                lush forest, the variety of terrain keeps it exciting. It is great exercise and a perfect
+                hobby for anyone looking to clear their mind.
+            </p>
+
+            <br />
+            <a asp-controller="Home" asp-action="Calculator" class="btn btn-primary">Book a Hiking Tutor Session</a>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12 text-center">
+            <img src="~/img/hobby2.jpg" alt="Hiking gear" class="img-fluid rounded" style="max-height: 300px;" />
+        </div>
+    </div>
+</div>
